@@ -34,7 +34,13 @@
       <footer><span>Su šiluma, Lietuvai <span class="heart">♥</span></span><a href="https://adomaskn.github.io/?lang=lt">adomaskn.github.io</a></footer>
     </main>
     <section id="detail-view" class="detail-view" hidden aria-live="polite"></section>
+    <aside class="analytics-banner" id="analytics-banner" role="dialog" aria-label="Analitikos pasirinkimai" hidden>
+      <p id="analytics-message">Naudojame „Google Analytics“ apsilankymams suprasti ir svetainei tobulinti. Analitika įjungiama tik jums sutikus. Savo pasirinkimą galėsite pakeisti privatumo nustatymuose.</p>
+      <div class="analytics-actions"><button class="analytics-accept" type="button" data-analytics-choice="accepted">Sutinku su analitika</button><button type="button" data-analytics-choice="rejected">Nesutinku</button></div>
+    </aside>
+    <button class="analytics-settings" id="analytics-settings" type="button">Privatumo nustatymai</button>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     <script src="./app.js"></script>
+    <script src="./analytics-consent.js"></script>
   </body>
 </html>
