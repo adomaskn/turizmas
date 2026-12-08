@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f5ef" />
+    <title>Kalėdų eglučių įžiebimai Lietuvoje 2026</title>
+    <meta name="description" content="2026 m. Kalėdų eglučių įžiebimų žemėlapis Lietuvoje: datos, laikai, vietos ir organizatorių programos." />
+    <link rel="canonical" href="https://adomaskn.github.io/turizmas/egluciu-iziebimas-2026/" />
+    <link rel="preconnect" href="https://unpkg.com" />
+    <link rel="preconnect" href="https://tile.openstreetmap.org" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" id="calendars-link" href="../">← Renginių kalendoriai</a>
+      <span class="clock">Lietuvos laikas <time id="clock"></time></span>
+    </header>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">LIETUVA · 2026 M. ŽIEMA</p>
+        <h1>Uždekime<br /><em>Kalėdų laukimą.</em></h1>
+        <p class="lead">Eglučių įžiebimo šventės visoje Lietuvoje — pasirinkite miestą žemėlapyje ir atraskite, kas jūsų laukia.</p>
+        <div class="stats"><strong id="event-count"></strong><span>šventės</span><i></i><strong id="date-range"></strong><span>2026</span></div>
+        <p id="next-event" class="next-event" hidden>Artimiausias įžiebimas <a></a> <span></span></p>
+      </section>
+      <section class="explorer" aria-label="Renginių žemėlapis">
+        <div class="map-shell">
+          <div class="map-heading"><div><span class="eyebrow">ATRASKITE SAVO KALĖDAS</span><h2>Šventės žemėlapyje</h2></div><label class="filter-label" for="date-filter">Data <select id="date-filter"><option value="all">Visos datos</option></select></label></div>
+          <div id="map" role="application" aria-label="Interaktyvus eglučių įžiebimo renginių žemėlapis"></div>
+          <div class="map-footer"><span><b class="legend-gradient"></b> Data: geltona → raudona <b class="legend-past"></b> jau įvyko</span><span>Žemėlapis © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></span></div>
+        </div>
+        <aside class="event-list" aria-label="Renginių sąrašas"><div class="list-top"><div><span class="eyebrow">KALENDORIUS</span><h2>Renginių datos</h2></div><span id="visible-count" class="count-pill">50</span></div><div id="event-list-items"></div></aside>
+      </section>
+      <details class="credit calendar-sources" id="saltiniai">
+        <summary>Kalendoriaus šaltiniai</summary>
+        <ul>
+          <li><a href="https://kelionessuvaikais.lt/lietuvos-miestu-egluciu-iziebimas-2026-detalus-svenciu-kalendorius/">Kelionės su vaikais</a></li>
+          <li><a href="https://www.makaliauslietuva.lt/ka-veikti-lietuvoje/kaledos-lietuvoje-2026/">Makaliaus Lietuva</a></li>
+          <li><a href="https://dovanyste.lt/eglutes-iziebimas#visos-egles">Dovanystė · visa eglučių galerija</a></li>
+          <li><a href="https://www.facebook.com/kelionessuvaikais/posts/1176098024975190/">Kelionės su vaikais · Facebook diskusija</a></li>
+        </ul>
+      </details>
+    </main>
+    <section id="detail-view" class="detail-view" hidden></section>
+    <aside class="analytics-banner" id="analytics-banner" role="dialog" aria-label="Analitikos pasirinkimai" hidden>
+      <p id="analytics-message">Naudojame „Google Analytics“ apsilankymams suprasti ir svetainei tobulinti. Analitika įjungiama tik jums sutikus. Savo pasirinkimą galėsite pakeisti privatumo nustatymuose.</p>
+      <div class="analytics-actions"><button class="analytics-accept" type="button" data-analytics-choice="accepted">Sutinku su analitika</button><button type="button" data-analytics-choice="rejected">Nesutinku</button></div>
+    </aside>
+    <button class="analytics-settings" id="analytics-settings" type="button">Privatumo nustatymai</button>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="../analytics-consent.js"></script>
+    <script src="./events.js"></script>
+    <script src="./updates.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

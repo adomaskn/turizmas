@@ -6,3 +6,25 @@
 @media(max-width:540px){.detail-backdrop{padding:14px}.detail-inner{max-height:88vh;padding:34px 22px 26px}.detail-inner h2{font-size:28px}}
 .legend-gradient{display:inline-block;width:46px;height:8px;border-radius:8px;vertical-align:middle;margin:0 5px;background:linear-gradient(90deg,#f2c94c,#c74638)}.legend-past{display:inline-block;width:8px;height:8px;border-radius:50%;vertical-align:middle;margin:0 4px 0 9px;background:#a3a7a2}
 .analytics-banner{position:fixed;z-index:1200;right:20px;bottom:20px;width:min(460px,calc(100vw - 32px));padding:18px;border:1px solid #cbd5e1;border-radius:14px;background:#fff;box-shadow:0 12px 38px rgba(15,23,42,.2);color:#334155}.analytics-banner[hidden]{display:none}.analytics-banner p{margin:0 0 12px;line-height:1.5;font-size:13px}.analytics-actions{display:flex;flex-wrap:wrap;gap:8px}.analytics-actions button,.analytics-settings{border:1px solid #cbd5e1;border-radius:999px;padding:8px 12px;background:#f8fafc;color:#0f172a;font:500 12px 'DM Sans',sans-serif;cursor:pointer}.analytics-actions .analytics-accept{background:#234b39;color:#fff;border-color:#234b39}.analytics-settings{position:fixed;z-index:1100;right:20px;bottom:14px;box-shadow:0 4px 15px rgba(15,23,42,.12)}@media(max-width:540px){.analytics-banner{right:12px;bottom:12px}.analytics-settings{right:12px;bottom:10px}}
+
+/* Calendar hub and live event details. */
+.hub-section { max-width: 760px; margin: 0 0 32px; }
+.hub-card { padding: 18px 22px; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+.hub-card h3, .hub-card p { margin: 0; }
+.hub-card p { margin-top: 8px; color: #555e55; }
+.hub-card a, .calendar-sources a { color: var(--green); }
+.clock { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .3em .6em; letter-spacing: 0; text-align: right; }
+.clock time, .row-countdown, .detail-countdown, .next-event span { font-variant-numeric: tabular-nums; }
+.clock time { color: var(--green); font-weight: 700; }
+.calendar-sources { margin: 0 0 72px; }
+.calendar-sources summary { width: fit-content; cursor: pointer; }
+.event-row { text-decoration: none; }
+.row-countdown { display: block; color: var(--green); margin-top: 3px; font-size: 11px; }
+.row-countdown[hidden] { display: none; }
+.detail-countdown, .next-event { color: var(--green); font-size: 13px; font-weight: 700; }
+.next-event a { color: inherit; margin: 0 4px; }
+.next-event span { display: inline-block; font-weight: 500; }
+.event-photo { margin: 16px 0; }
+.event-photo img { display: block; width: 100%; max-height: 235px; object-fit: contain; background: #eeeae0; border-radius: 6px; }
+.event-photo figcaption { margin-top: 6px; color: #555e55; font-size: 11px; }
+.event-photo a { color: var(--green); }
